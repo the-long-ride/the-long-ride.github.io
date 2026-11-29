@@ -6,12 +6,12 @@
     "stars": 4,
     "primaryLanguage": "TypeScript",
     "latestRelease": {
-      "tag": "v1.3.2",
-      "url": "https://github.com/the-long-ride/aevra/releases/tag/v1.3.2",
-      "publishedAt": "2026-10-30T11:19:29Z"
+      "tag": "v1.3.3",
+      "url": "https://github.com/the-long-ride/aevra/releases/tag/v1.3.3",
+      "publishedAt": "2026-11-29T12:07:32Z"
     },
     "hasRelease": true,
-    "totalDownloads": 52,
+    "totalDownloads": 57,
     "logoUrl": "https://raw.githubusercontent.com/the-long-ride/aevra/main/assets/aevra-logo.png",
     "updatedAt": "2026-11-01T13:08:17Z"
   },
@@ -22,12 +22,12 @@
     "stars": 0,
     "primaryLanguage": "TypeScript",
     "latestRelease": {
-      "tag": "v1.0.1",
-      "url": "https://github.com/the-long-ride/aevra-browser-use/releases/tag/v1.0.1",
-      "publishedAt": "2026-11-06T06:06:51Z"
+      "tag": "v1.1.0",
+      "url": "https://github.com/the-long-ride/aevra-browser-use/releases/tag/v1.1.0",
+      "publishedAt": "2026-11-29T12:05:59Z"
     },
     "hasRelease": true,
-    "totalDownloads": 2,
+    "totalDownloads": 6,
     "logoUrl": "https://raw.githubusercontent.com/the-long-ride/aevra-browser-use/main/shared/aevra/apps/extension/icons/icon-128.png",
     "updatedAt": "2026-11-06T06:03:42Z"
   },
@@ -38,12 +38,12 @@
     "stars": 0,
     "primaryLanguage": "Rust",
     "latestRelease": {
-      "tag": "v1.0.0",
-      "url": "https://github.com/the-long-ride/aevra-desktop-use/releases/tag/v1.0.0",
-      "publishedAt": "2026-10-19T09:41:24Z"
+      "tag": "v1.1.0",
+      "url": "https://github.com/the-long-ride/aevra-desktop-use/releases/tag/v1.1.0",
+      "publishedAt": "2026-11-29T12:43:24Z"
     },
     "hasRelease": true,
-    "totalDownloads": 3,
+    "totalDownloads": 39,
     "logoUrl": "https://raw.githubusercontent.com/the-long-ride/aevra-desktop-use/main/packaging/icons/aevra-logo.png",
     "updatedAt": "2026-11-04T03:50:23Z"
   },
@@ -87,7 +87,7 @@
       "publishedAt": "2026-11-22T05:50:28Z"
     },
     "hasRelease": true,
-    "totalDownloads": 708,
+    "totalDownloads": 712,
     "logoUrl": "https://raw.githubusercontent.com/the-long-ride/markdown-explorer/main/ui/assets/logos/logo.png",
     "updatedAt": "2026-11-17T10:30:04Z"
   },
@@ -119,7 +119,7 @@
       "publishedAt": "2026-11-27T05:39:00Z"
     },
     "hasRelease": true,
-    "totalDownloads": 34,
+    "totalDownloads": 38,
     "logoUrl": "/projects/opendrive/logo.svg",
     "updatedAt": "2026-11-22T05:17:05Z"
   },
@@ -130,12 +130,12 @@
     "stars": 3,
     "primaryLanguage": "TypeScript",
     "latestRelease": {
-      "tag": "v1.3.2",
-      "url": "https://github.com/the-long-ride/QuotaShift/releases/tag/v1.3.2",
-      "publishedAt": "2026-11-21T19:23:20Z"
+      "tag": "v1.3.3",
+      "url": "https://github.com/the-long-ride/QuotaShift/releases/tag/v1.3.3",
+      "publishedAt": "2026-11-29T12:11:16Z"
     },
     "hasRelease": true,
-    "totalDownloads": 261,
+    "totalDownloads": 267,
     "logoUrl": "https://raw.githubusercontent.com/the-long-ride/QuotaShift/main/assets/icons/quota-shift-logo.png",
     "updatedAt": "2026-11-25T04:33:11Z"
   },
