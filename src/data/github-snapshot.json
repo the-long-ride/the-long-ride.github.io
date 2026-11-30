@@ -59,7 +59,7 @@
       "publishedAt": "2026-11-26T04:17:36Z"
     },
     "hasRelease": true,
-    "totalDownloads": 22,
+    "totalDownloads": 23,
     "logoUrl": "https://raw.githubusercontent.com/the-long-ride/engram/main/media/logo/engram-logo-black-transparent.svg",
     "updatedAt": "2026-11-25T19:50:34Z"
   },
@@ -87,7 +87,7 @@
       "publishedAt": "2026-11-22T05:50:28Z"
     },
     "hasRelease": true,
-    "totalDownloads": 712,
+    "totalDownloads": 732,
     "logoUrl": "https://raw.githubusercontent.com/the-long-ride/markdown-explorer/main/ui/assets/logos/logo.png",
     "updatedAt": "2026-11-17T10:30:04Z"
   },
@@ -130,12 +130,12 @@
     "stars": 3,
     "primaryLanguage": "TypeScript",
     "latestRelease": {
-      "tag": "v1.3.3",
-      "url": "https://github.com/the-long-ride/QuotaShift/releases/tag/v1.3.3",
-      "publishedAt": "2026-11-29T12:11:16Z"
+      "tag": "v1.3.4",
+      "url": "https://github.com/the-long-ride/QuotaShift/releases/tag/v1.3.4",
+      "publishedAt": "2026-11-30T09:03:03Z"
     },
     "hasRelease": true,
-    "totalDownloads": 267,
+    "totalDownloads": 269,
     "logoUrl": "https://raw.githubusercontent.com/the-long-ride/QuotaShift/main/assets/icons/quota-shift-logo.png",
     "updatedAt": "2026-11-25T04:33:11Z"
   },
