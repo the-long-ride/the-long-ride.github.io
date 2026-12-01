@@ -43,7 +43,7 @@
       "publishedAt": "2026-11-29T12:43:24Z"
     },
     "hasRelease": true,
-    "totalDownloads": 39,
+    "totalDownloads": 40,
     "logoUrl": "https://raw.githubusercontent.com/the-long-ride/aevra-desktop-use/main/packaging/icons/aevra-logo.png",
     "updatedAt": "2026-11-04T03:50:23Z"
   },
@@ -87,7 +87,7 @@
       "publishedAt": "2026-11-22T05:50:28Z"
     },
     "hasRelease": true,
-    "totalDownloads": 732,
+    "totalDownloads": 974,
     "logoUrl": "https://raw.githubusercontent.com/the-long-ride/markdown-explorer/main/ui/assets/logos/logo.png",
     "updatedAt": "2026-11-17T10:30:04Z"
   },
@@ -114,20 +114,20 @@
     "stars": 2,
     "primaryLanguage": "Rust",
     "latestRelease": {
-      "tag": "v0.3.0",
-      "url": "https://github.com/the-long-ride/opendrive/releases/tag/v0.3.0",
-      "publishedAt": "2026-11-27T05:39:00Z"
+      "tag": "v0.4.0",
+      "url": "https://github.com/the-long-ride/opendrive/releases/tag/v0.4.0",
+      "publishedAt": "2026-12-01T04:29:47Z"
     },
     "hasRelease": true,
-    "totalDownloads": 38,
+    "totalDownloads": 51,
     "logoUrl": "/projects/opendrive/logo.svg",
-    "updatedAt": "2026-11-22T05:17:05Z"
+    "updatedAt": "2026-12-01T18:40:15Z"
   },
   "quotashift": {
     "slug": "quotashift",
     "name": "QuotaShift",
     "url": "https://github.com/the-long-ride/QuotaShift",
-    "stars": 3,
+    "stars": 4,
     "primaryLanguage": "TypeScript",
     "latestRelease": {
       "tag": "v1.3.4",
@@ -135,9 +135,9 @@
       "publishedAt": "2026-11-30T09:03:03Z"
     },
     "hasRelease": true,
-    "totalDownloads": 269,
+    "totalDownloads": 271,
     "logoUrl": "https://raw.githubusercontent.com/the-long-ride/QuotaShift/main/assets/icons/quota-shift-logo.png",
-    "updatedAt": "2026-11-25T04:33:11Z"
+    "updatedAt": "2026-12-01T09:49:17Z"
   },
   "voxveil": {
     "slug": "voxveil",
