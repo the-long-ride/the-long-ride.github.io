@@ -1,14 +1,14 @@
 ---
 title: "Markdown Explorer"
 slug: "markdown-explorer"
-problem: "Markdown is the universal language for technical notes, agent workflows, and documentation, but existing tools force an unpleasant compromise: either crude raw-text editors or heavy cloud platforms that lock your files behind proprietary databases."
-value: "An uncompromising local-first Markdown editor and workspace engine built to be the world's finest authoring environment: instant split-pane editing, live diagram and math rendering, and private full-text search across VS Code, Chromium, and desktop runtimes."
-summary: "An ambitious local-first Markdown editor and knowledge workspace: fluid text authoring, live preview, rich diagrams, math, document conversion, and multi-runtime delivery with zero telemetry."
+problem: "As a folder of Markdown notes or documentation grows, finding related files, editing rich content, and reviewing changes can take several separate tools."
+value: "Search and edit a local Markdown workspace, follow connections in Graph View, and publish notes as HTML, PDF, or a static website."
+summary: "A local-first Markdown workspace for desktop, VS Code, and the web, with full-text search, Graph View, rich previews, Git diffs, and export tools."
 status: "released"
 releaseState: "released"
 category: "developer-tools"
 role: "Creator"
-stack: ["TypeScript", "React", "Tauri", "VS Code API", "Chromium"]
+stack: ["TypeScript", "React", "Tauri", "Electron", "VS Code API"]
 repo: "https://github.com/the-long-ride/markdown-explorer"
 homepage: "https://the-long-ride.github.io/markdown-explorer/"
 demo: "https://www.youtube.com/watch?v=44lXcn-hWe0"
@@ -18,21 +18,22 @@ logo: "https://raw.githubusercontent.com/the-long-ride/markdown-explorer/main/ui
 deepDive: true
 ---
 
-## Building the world's finest local-first Markdown editor
+## Work directly in your notes folder
 
-Markdown was created to be simple, durable, and human-readable. It has become the foundational text layer for engineers, technical thinkers, and AI agents. Yet most modern Markdown software either stays trapped as a basic viewer or balloons into a bloated cloud suite that hides your files in proprietary silos.
+Open a folder of Markdown or MDX files and search across it, follow wiki links, or embed a note inside another with transclusion. Bookmarks help you return to specific passages.
 
-Markdown Explorer is built with a singular ambition: to be the world's most capable, local-first Markdown editor and workspace. It unites the speed of a distraction-free code editor with the rich visual power of a modern publishing platform—running entirely on your machine.
+## Explore links in Graph View
 
-## Fluid authoring meets rich live rendering
+In the desktop and web apps, open **Workspace Insights → Graph** to see how documents connect through links and shared tags.
 
-Authoring technical documents demands more than raw words and bullet points. Markdown Explorer pairs split-pane editing and synchronized scrolling with instant live previews:
+**In development.** A document-level **Graph Cards** mode turns sections and linked files into a mind map. You can switch layouts and open a section in a reader beside the graph.
 
-- **Rich technical document blocks**: native, real-time rendering for Mermaid and PlantUML diagrams, KaTeX mathematical formulas, syntax-highlighted code blocks, interactive tables, charts, and frontmatter metadata.
-- **Deep workspace indexing**: instant full-text search and navigation across thousands of files with an integrated file tree, table of contents, and multi-document tabs.
-- **Local document conversion**: export and render workflows covering PDF, DOCX, presentation slides, and spreadsheets entirely offline without cloud dependencies.
-- **Uncompromising local privacy**: zero telemetry, zero tracking, and zero remote servers. Your notes and knowledge base remain private files on your own filesystem.
+## Edit, preview, and review changes
 
-## One editor across your entire workflow
+Edit Markdown source alongside its preview or edit a section in place. The preview renders Mermaid diagrams, KaTeX math, highlighted code, and interactive tables and charts. Desktop and VS Code can also browse local Git snapshots and compare revisions in source, split, or rendered views. Git browsing is read-only.
 
-Whether working in a browser tab, inside an IDE, or in a dedicated native window, Markdown Explorer runs seamlessly across VS Code extensions, Chromium, and native desktop builds with the exact same precision, keyboard shortcuts, and authoring feel.
+## Preview and publish documents
+
+On desktop and in VS Code, opt in to local previews for PDFs, Office files, and other supported documents. Export an individual document, a selection, or a whole workspace as standalone HTML, a ZIP of a static website, or a PDF.
+
+Markdown Explorer is available as a standalone web app, a VS Code extension, and a desktop app for Windows, macOS, and Linux. It processes workspace files locally without uploads or telemetry.

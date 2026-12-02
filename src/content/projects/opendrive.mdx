@@ -1,9 +1,9 @@
 ---
 title: "OpenDrive"
 slug: "opendrive"
-problem: "Google Drive lacks an official Linux desktop client, while using multiple accounts often requires switching identities or relying on separate mounting tools."
-value: "A free, open-source multi-account desktop client with native filesystem integration, on-demand file hydration, and credentials controlled by the user."
-summary: "A cross-platform Rust desktop client for multiple Google Drive accounts, with native filesystem mounting, lazy file hydration, and local credential storage."
+problem: "Working across several Google Drive accounts can mean switching browser sessions, downloading files by hand, and managing local copies yourself."
+value: "Browse and manage multiple Drive accounts from one desktop app, open files on demand through native mounts, and choose when to sync local copies."
+summary: "An open-source Google Drive desktop client with multi-account browsing, native mounts, explicit sync controls, and a built-in MCP server."
 status: "released"
 releaseState: "released"
 category: "local-first"
@@ -16,28 +16,20 @@ logo: "/projects/opendrive/logo.svg"
 deepDive: false
 ---
 
-## One client for multiple Drive accounts
+## Browse multiple Google Drive accounts
 
-OpenDrive is a free, open-source desktop application for accessing multiple Google Drive accounts on Windows, macOS, and Linux. The aim is to make remote files accessible as native filesystem entries without relying on a proprietary cloud synchronization middleman or passing Google OAuth tokens through third-party servers.
+OpenDrive brings My Drive, Shared with me, Favorites, and Trash into one desktop Explorer. Search across folders, manage files in batches, and use the details pane to preview files and check recent activity. Open a file’s revision history, manage sharing, or copy its Google Drive link from the same app.
 
-The client uses Rust with an `egui` desktop interface. Authentication, Google Drive API access, local metadata, and synchronization live in separate crates rather than being coupled to the UI.
+## Mount drives and control local copies
 
-## Filesystem integration on each platform
+OpenDrive downloads file contents when needed. Windows uses the Cloud Files API with a shortcut under **This PC**, macOS mounts over local NFSv3, and Linux uses FUSE3.
 
-OpenDrive uses each operating system's available filesystem interfaces:
+Use **Sync Down** to fetch a local copy, **Sync Up** to send changes to Drive, or **Sync Up & Clear Local** to upload and verify changes before clearing the local copy.
 
-- **Windows:** the built-in Cloud Files API (CFAPI), plus an optional virtual drive letter.
-- **macOS:** a localhost NFSv3 mount without requiring macFUSE.
-- **Linux:** standard userspace FUSE3.
+## Connect tools and manage credentials
 
-On-demand file hydration avoids downloading entire Drive libraries before browsing. A local SQLite index and upload queue support synchronization and write-back.
+The built-in MCP server lets AI tools inspect connected drives using standard input and output or authenticated localhost HTTP. Access starts in read-only mode, and you can grant write access per account.
 
-## Credentials stay in the user's control
-
-Accounts connect through user-provided Google Cloud OAuth desktop credentials or service account credentials. Native OS credential storage protects secrets, and encrypted credential backup is available for portability.
-
-### Architecture choices
-
-Filesystem callbacks vary substantially between Windows, macOS, and Linux. OpenDrive isolates their native adapters behind a shared virtual-filesystem engine, preserving a consistent synchronization model without pretending that each operating system has identical semantics.
+Connect with your own Google Cloud OAuth or service account credentials. The app stores secrets in the operating system’s credential store and supports encrypted credential backups.
 
 [Source code, setup guide, and downloads](https://github.com/the-long-ride/opendrive)
