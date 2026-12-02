@@ -1,6 +1,7 @@
 ---
 import StatusBadge from "./StatusBadge.astro";
-import type { RepositoryMetadata } from "../../lib/github-metadata";
+import { getOwnedRepositoryName, type RepositoryMetadata } from "../../lib/github-metadata";
+import { getProjectDemo } from "../../lib/project-demo";
 interface Props {
   entry: {
     data: {
@@ -11,7 +12,9 @@ interface Props {
       status: "released" | "in-development";
       stack: string[];
       category: string;
+      repo: string;
       logo?: string;
+      demo?: string;
     };
   };
   metadata?: RepositoryMetadata;
@@ -22,6 +25,7 @@ const { entry, metadata, index, collection = "projects" } = Astro.props;
 const { data } = entry;
 const href = collection === "lab" ? `/lab/${data.slug}/` : `/projects/${data.slug}/`;
 const logoSrc = metadata?.logoUrl ?? data.logo;
+const demo = getProjectDemo(data.demo ?? metadata?.homepage);
 const marks: Record<string, string> = {
   engram: "EN",
   aevra: "AE",
@@ -36,7 +40,11 @@ const marks: Record<string, string> = {
 };
 ---
 
-<article class="project-card" data-project={data.slug}>
+<article
+  class="project-card"
+  data-project={data.slug}
+  data-github-repository={getOwnedRepositoryName(data.repo)}
+>
   <div class="project-card-main">
     <a class="project-card-click-area" href={href} aria-label={`Read ${data.title} case study`}></a>
     <div class="project-visual" aria-hidden="true">
@@ -72,28 +80,38 @@ const marks: Record<string, string> = {
       <p class="project-value">{data.value}</p>
       <div class="project-card-foot">
         <span>{data.stack.slice(0, 3).join(" · ")}</span>
-        {metadata?.latestRelease?.tag && (
-          <a
-            class="project-foot-link"
-            href={metadata.latestRelease.url}
-            target="_blank"
-            rel="noreferrer"
-            title={`View ${metadata.latestRelease.tag} release on GitHub`}
-          >
-            {metadata.latestRelease.tag}
-          </a>
-        )}
-        {metadata?.totalDownloads !== undefined && metadata.totalDownloads > 0 && (
-          <a
-            class="project-foot-link"
-            href={`${metadata.url}/releases`}
-            target="_blank"
-            rel="noreferrer"
-            title="View total asset downloads on GitHub"
-          >
-            ↓ {metadata.totalDownloads.toLocaleString()} assets
-          </a>
-        )}
+        <a
+          class="project-foot-link"
+          href={metadata?.latestRelease?.url}
+          target="_blank"
+          rel="noreferrer"
+          title="View latest release on GitHub"
+          data-github-release
+          hidden={!metadata?.latestRelease}
+        >
+          <span data-github-value>{metadata?.latestRelease?.tag}</span>
+        </a>
+        <a
+          class="project-foot-link"
+          href={metadata?.totalDownloads ? `${metadata.url}/releases` : undefined}
+          target="_blank"
+          rel="noreferrer"
+          title="View total asset downloads on GitHub"
+          data-github-downloads
+          hidden={!metadata?.totalDownloads}
+        >
+          ↓ <span data-github-value>{metadata?.totalDownloads.toLocaleString()}</span> assets
+        </a>
+        <a
+          class="project-foot-link project-demo-link"
+          href={demo?.href}
+          target="_blank"
+          rel="noreferrer"
+          data-github-demo={!data.demo ? "link" : undefined}
+          hidden={!demo}
+        >
+          Demo
+        </a>
         <span class="project-arrow" aria-hidden="true">
           ↗
         </span>
@@ -101,3 +119,7 @@ const marks: Record<string, string> = {
     </div>
   </div>
 </article>
+
+<script>
+  import "./live-projects";
+</script>

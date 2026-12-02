@@ -2,19 +2,49 @@
 import SectionLabel from "../ui/SectionLabel.astro";
 import ExternalLink from "../ui/ExternalLink.astro";
 import { smallProjects } from "../../data/small-projects";
+import { getOwnedRepositoryName } from "../../lib/github-metadata";
+import { getProjectDemo } from "../../lib/project-demo";
 ---
 
 <section class="small-section" aria-labelledby="small-title">
   <SectionLabel label="Smaller tools" index="02" />
   <h2 id="small-title">Small projects</h2>
   <ul class="small-list">
-    {smallProjects.map((item, index) => (
-      <li class="small-item">
-        <span class="small-index">{String(index + 1).padStart(2, "0")}</span>
-        <h3>{item.name}</h3>
-        <p>{item.summary}</p>
-        <ExternalLink href={item.repo}>Repository</ExternalLink>
-      </li>
-    ))}
+    {smallProjects.map((item, index) => {
+      const repository = getOwnedRepositoryName(item.repo);
+      const demo = getProjectDemo(item.demo);
+      return (
+        <li class="small-item" data-github-repository={repository}>
+          <span class="small-index">{String(index + 1).padStart(2, "0")}</span>
+          <h3>{item.name}</h3>
+          <p>{item.summary}</p>
+          <div class="small-item-links">
+            <ExternalLink href={item.repo}>Repository</ExternalLink>
+            <span
+              class="small-item-links"
+              data-github-demo={!item.demo ? "links" : undefined}
+              hidden={!demo}
+            >
+              <a
+                class="external-link"
+                href={demo?.href}
+                data-github-demo-link
+                target="_blank"
+                rel="noreferrer"
+              >
+                Demo <span aria-hidden="true">↗</span>
+              </a>
+              <a class="external-link" href={`/projects/small/${repository?.toLowerCase()}/`}>
+                Details
+              </a>
+            </span>
+          </div>
+        </li>
+      );
+    })}
   </ul>
 </section>
+
+<script>
+  import "./live-projects";
+</script>

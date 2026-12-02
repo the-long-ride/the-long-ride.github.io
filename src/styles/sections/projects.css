@@ -216,6 +216,10 @@
   text-decoration: underline;
   text-underline-offset: 3px;
 }
+.project-demo-link {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
 .project-arrow {
   margin-left: auto;
   color: var(--amber);
@@ -356,6 +360,21 @@
 .project-meta dd a:hover {
   color: var(--amber);
   text-decoration-color: var(--amber);
+}
+.small-case-study .project-meta:not(:has(> :not([hidden]))) {
+  display: none;
+}
+.case-study-demo {
+  width: min(760px, 100%);
+  margin: clamp(2rem, 5vw, 4rem) auto 0;
+}
+.case-study-demo iframe {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  min-height: 200px;
+  margin-bottom: 0.75rem;
+  border: 1px solid var(--line-soft);
 }
 .case-study-body {
   width: min(760px, 100%);
@@ -582,7 +601,7 @@
   gap: 1rem;
 }
 
-/* Small projects: compact rows, repository link only. */
+/* Small projects */
 .small-section {
   margin-top: clamp(5rem, 10vw, 9rem);
   padding-top: clamp(2.5rem, 5vw, 4rem);
@@ -625,6 +644,11 @@
 .small-item .external-link {
   font-family: var(--font-mono);
   font-size: 0.68rem;
+.small-item-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 0.8rem;
+}
   letter-spacing: 0.08em;
   text-transform: uppercase;
   white-space: nowrap;
@@ -635,7 +659,7 @@
     gap: 0.4rem 0.75rem;
   }
   .small-item p,
-  .small-item .external-link {
+  .small-item-links {
     grid-column: 2;
   }
 }

@@ -3,9 +3,10 @@ import type { CollectionEntry } from "astro:content";
 import { getCollection, render } from "astro:content";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import ProjectMeta from "../../components/projects/ProjectMeta.astro";
+import ProjectDemo from "../../components/projects/ProjectDemo.astro";
 import StatusBadge from "../../components/projects/StatusBadge.astro";
 import ExternalLink from "../../components/ui/ExternalLink.astro";
-import { getRepositoryMetadata } from "../../lib/github-metadata";
+import { getOwnedRepositoryName, getRepositoryMetadata } from "../../lib/github-metadata";
 export async function getStaticPaths() {
   const entries = await getCollection("lab");
   return entries.map((entry) => ({ params: { slug: entry.data.slug }, props: { entry } }));
@@ -20,7 +21,10 @@ const logoSrc = metadata.logoUrl ?? entry.data.logo;
 ---
 
 <BaseLayout title={`${entry.data.title} — Lab`} description={entry.data.summary}>
-  <article class="case-study lab-case-study">
+  <article
+    class="case-study lab-case-study"
+    data-github-repository={getOwnedRepositoryName(entry.data.repo)}
+  >
     <header class="case-study-header">
       <a class="back-link" href="/lab/">
         ← Lab
@@ -62,6 +66,7 @@ const logoSrc = metadata.logoUrl ?? entry.data.logo;
         metadata={metadata}
       />
     </header>
+    <ProjectDemo title={entry.data.title} demo={entry.data.demo} homepage={metadata.homepage} />
     <div class="prose case-study-body">
       <Content />
     </div>

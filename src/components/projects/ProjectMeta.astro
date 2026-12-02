@@ -1,61 +1,81 @@
 ---
-import type { RepositoryMetadata } from "../../lib/github-metadata";
+import { formatPushDate, type RepositoryMetadata } from "../../lib/github-metadata";
 interface Props {
-  role: string;
-  stack: string[];
-  status: "released" | "in-development";
+  role?: string;
+  stack?: string[];
+  status?: "released" | "in-development";
   metadata?: RepositoryMetadata;
 }
 const { role, stack, status, metadata } = Astro.props;
+const pushDate = formatPushDate(metadata?.pushedAt);
 ---
 
 <dl class="project-meta">
-  <div>
-    <dt>Role</dt>
-    <dd>{role}</dd>
-  </div>
-  <div>
-    <dt>Status</dt>
+  {role && (
+    <div>
+      <dt>Role</dt>
+      <dd>{role}</dd>
+    </div>
+  )}
+  <div
+    data-github-release-row={status ? undefined : ""}
+    hidden={!status && !metadata?.latestRelease}
+  >
+    <dt>{status ? "Status" : "Release"}</dt>
     <dd>
-      {status === "released" && metadata?.latestRelease ? (
-        <a
-          href={metadata.latestRelease.url}
-          target="_blank"
-          rel="noreferrer"
-          title={`View ${metadata.latestRelease.tag} on GitHub`}
-        >
-          {metadata.latestRelease.tag}
-        </a>
-      ) : status === "released" ? (
-        "Released"
+      {status !== "in-development" ? (
+        <>
+          <a
+            href={metadata?.latestRelease?.url}
+            target="_blank"
+            rel="noreferrer"
+            title="View latest release on GitHub"
+            data-github-release
+            hidden={!metadata?.latestRelease}
+          >
+            <span data-github-value>{metadata?.latestRelease?.tag}</span>
+          </a>
+          {status && (
+            <span data-github-release-fallback hidden={Boolean(metadata?.latestRelease)}>
+              Released
+            </span>
+          )}
+        </>
       ) : (
         "In development"
       )}
     </dd>
   </div>
-  {metadata?.totalDownloads !== undefined && metadata.totalDownloads > 0 && (
-    <div>
-      <dt>Downloads</dt>
-      <dd>
-        <a
-          href={`${metadata.url}/releases`}
-          target="_blank"
-          rel="noreferrer"
-          title="View release downloads on GitHub"
-        >
-          {metadata.totalDownloads.toLocaleString()} assets
-        </a>
-      </dd>
-    </div>
-  )}
-  <div>
-    <dt>Stack</dt>
-    <dd>{stack.join(" · ")}</dd>
+  <div data-github-downloads-row hidden={!metadata?.totalDownloads}>
+    <dt>Downloads</dt>
+    <dd>
+      <a
+        href={metadata?.totalDownloads ? `${metadata.url}/releases` : undefined}
+        target="_blank"
+        rel="noreferrer"
+        title="View release downloads on GitHub"
+        data-github-downloads
+      >
+        <span data-github-value>{metadata?.totalDownloads.toLocaleString()}</span> assets
+      </a>
+    </dd>
   </div>
-  {metadata?.primaryLanguage && (
+  {stack?.length ? (
     <div>
-      <dt>Primary</dt>
-      <dd>{metadata.primaryLanguage}</dd>
+      <dt>Stack</dt>
+      <dd>{stack.join(" · ")}</dd>
     </div>
-  )}
+  ) : null}
+  <div data-github-language hidden={!metadata?.primaryLanguage}>
+    <dt>Primary</dt>
+    <dd data-github-value>{metadata?.primaryLanguage}</dd>
+  </div>
+  <div data-github-pushed hidden={!pushDate}>
+    <dt>Last push</dt>
+    <dd>
+      <time datetime={metadata?.pushedAt} data-github-value>
+        {pushDate}
+      </time>
+    </dd>
+  </div>
 </dl>

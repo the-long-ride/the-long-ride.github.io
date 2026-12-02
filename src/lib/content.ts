@@ -17,6 +17,7 @@ export type PortfolioEntryLike = {
     stack: string[];
     repo: string;
     logo?: string;
+    demo?: string;
   };
 };
 export const approvedFeaturedSlugs = [

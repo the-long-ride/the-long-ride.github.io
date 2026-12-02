@@ -1,0 +1,43 @@
+---
+import { getProjectDemo } from "../../lib/project-demo";
+
+interface Props {
+  title: string;
+  demo?: string;
+  homepage?: string | null;
+}
+
+const { title, demo, homepage } = Astro.props;
+const projectDemo = getProjectDemo(demo ?? homepage);
+---
+
+<section
+  class="case-study-demo"
+  aria-labelledby="project-demo-title"
+  data-github-demo={!demo ? "section" : undefined}
+  hidden={!projectDemo}
+>
+  <h2 id="project-demo-title">Demo</h2>
+  <iframe
+    title={`${title} demo`}
+    src={projectDemo?.embed}
+    loading="lazy"
+    sandbox={projectDemo?.sandbox ?? ""}
+    referrerpolicy="strict-origin-when-cross-origin"
+    allow="encrypted-media; picture-in-picture; fullscreen"
+    allowfullscreen
+  ></iframe>
+  <a
+    class="external-link"
+    href={projectDemo?.href}
+    target="_blank"
+    rel="noreferrer"
+    data-github-demo-link
+  >
+    Open demo <span aria-hidden="true">↗</span>
+  </a>
+</section>
+
+<script>
+  import "./live-projects";
+</script>

@@ -3,9 +3,10 @@ import type { CollectionEntry } from "astro:content";
 import { getCollection, render } from "astro:content";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import ProjectMeta from "../../components/projects/ProjectMeta.astro";
+import ProjectDemo from "../../components/projects/ProjectDemo.astro";
 import StatusBadge from "../../components/projects/StatusBadge.astro";
 import ExternalLink from "../../components/ui/ExternalLink.astro";
-import { getRepositoryMetadata } from "../../lib/github-metadata";
+import { getOwnedRepositoryName, getRepositoryMetadata } from "../../lib/github-metadata";
 export async function getStaticPaths() {
   const projects = await getCollection("projects");
   return projects.map((project) => ({ params: { slug: project.data.slug }, props: { project } }));
@@ -20,7 +21,7 @@ const logoSrc = metadata.logoUrl ?? project.data.logo;
 ---
 
 <BaseLayout title={project.data.title} description={project.data.summary}>
-  <article class="case-study">
+  <article class="case-study" data-github-repository={getOwnedRepositoryName(project.data.repo)}>
     <header class="case-study-header">
       <a class="back-link" href="/projects/">
         ← Projects
@@ -57,18 +58,21 @@ const logoSrc = metadata.logoUrl ?? project.data.logo;
           <ExternalLink href={project.data.homepage}>Homepage</ExternalLink>
         )}
         <ExternalLink href={project.data.repo}>Source repository</ExternalLink>
-        {project.data.demo && <ExternalLink href={project.data.demo}>Live demo</ExternalLink>}
         {project.data.docs && <ExternalLink href={project.data.docs}>Documentation</ExternalLink>}
-        {metadata.latestRelease && (
-          <ExternalLink href={metadata.latestRelease.url}>
-            Release {metadata.latestRelease.tag}
-          </ExternalLink>
-        )}
-        {metadata.totalDownloads > 0 && (
-          <ExternalLink href={`${metadata.url}/releases`}>
-            {metadata.totalDownloads.toLocaleString()} downloads
-          </ExternalLink>
-        )}
+        <ExternalLink
+          href={metadata.latestRelease?.url}
+          data-github-release
+          hidden={!metadata.latestRelease}
+        >
+          Release <span data-github-value>{metadata.latestRelease?.tag}</span>
+        </ExternalLink>
+        <ExternalLink
+          href={metadata.totalDownloads ? `${metadata.url}/releases` : undefined}
+          data-github-downloads
+          hidden={!metadata.totalDownloads}
+        >
+          <span data-github-value>{metadata.totalDownloads.toLocaleString()}</span> downloads
+        </ExternalLink>
       </div>
       <ProjectMeta
         role={project.data.role}
@@ -77,6 +81,7 @@ const logoSrc = metadata.logoUrl ?? project.data.logo;
         metadata={metadata}
       />
     </header>
+    <ProjectDemo title={project.data.title} demo={project.data.demo} homepage={metadata.homepage} />
     <div class="prose case-study-body">
       <Content />
     </div>

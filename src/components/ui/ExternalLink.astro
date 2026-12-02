@@ -1,12 +1,10 @@
 ---
-interface Props {
-  href: string;
-  class?: string;
-}
-const { href, class: className } = Astro.props;
+import type { HTMLAttributes } from "astro/types";
+type Props = HTMLAttributes<"a">;
+const { class: className, ...attributes } = Astro.props;
 ---
 
-<a class:list={["external-link", className]} href={href} target="_blank" rel="noreferrer">
+<a class:list={["external-link", className]} target="_blank" rel="noreferrer" {...attributes}>
   <slot />
   <span aria-hidden="true">↗</span>
 </a>

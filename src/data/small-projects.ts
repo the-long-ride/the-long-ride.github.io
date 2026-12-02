@@ -2,9 +2,10 @@ export type SmallProject = {
   name: string;
   repo: string;
   summary: string;
+  demo?: string;
 };
 
-/** Small public projects: listed only, no detail page. */
+/** Small public projects with a short portfolio entry. */
 export const smallProjects: SmallProject[] = [
   {
     name: "AI Chatweb Supporter",

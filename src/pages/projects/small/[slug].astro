@@ -1,0 +1,44 @@
+---
+import type { SmallProject } from "../../../data/small-projects";
+import { smallProjects } from "../../../data/small-projects";
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import ProjectDemo from "../../../components/projects/ProjectDemo.astro";
+import ProjectMeta from "../../../components/projects/ProjectMeta.astro";
+import ExternalLink from "../../../components/ui/ExternalLink.astro";
+import { getOwnedRepositoryName } from "../../../lib/github-metadata";
+
+export function getStaticPaths() {
+  return smallProjects.flatMap((project) => {
+    const repository = getOwnedRepositoryName(project.repo);
+    return repository
+      ? [{ params: { slug: repository.toLowerCase() }, props: { project, repository } }]
+      : [];
+  });
+}
+
+interface Props {
+  project: SmallProject;
+  repository: string;
+}
+
+const { project, repository } = Astro.props;
+---
+
+<BaseLayout title={project.name} description={project.summary}>
+  <article class="case-study small-case-study" data-github-repository={repository}>
+    <header class="case-study-header">
+      <a class="back-link" href="/projects/#small-title">
+        ← Projects
+      </a>
+      <div class="case-study-title-row">
+        <h1>{project.name}</h1>
+      </div>
+      <p class="case-study-problem">{project.summary}</p>
+      <div class="case-study-links">
+        <ExternalLink href={project.repo}>Source repository</ExternalLink>
+      </div>
+      <ProjectMeta />
+    </header>
+    <ProjectDemo title={project.name} demo={project.demo} />
+  </article>
+</BaseLayout>

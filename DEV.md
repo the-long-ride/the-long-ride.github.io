@@ -51,9 +51,8 @@
 - Resume remains hidden until factual resume content is provided.
 
 ## Metadata Decision
-- GitHub metadata should be build-time generated.
-- Browser should not depend on GitHub API.
-- Keep fallback snapshot for build reliability.
+- Render build-time metadata with a committed snapshot fallback.
+- Refresh public data in the browser and keep the rendered values when GitHub is unavailable.
 
 ## Remaining Work
 - Deployment (plan Task 12) is deferred: no push, no deploy until the user says so.
@@ -96,7 +95,8 @@ tests/unit, tests/e2e
 ## Project Logos & Metadata Links
 - Project cards and case studies use dynamic repository links for each project's logo, latest version release, and total asset downloads instead of static values.
 - Dynamic logo links resolve to each repository's raw asset URL (`raw.githubusercontent.com/the-long-ride/...`), with local asset fallback in `public/projects/`.
-- Latest releases and total asset download counts are fetched from the GitHub Releases API at build time with committed fallback snapshot in `src/data/github-snapshot.json`.
+- Project pages render GitHub metadata at build time with `src/data/github-snapshot.json` as a fallback. The browser fetches public repository and release metadata on load and refreshes every 15 minutes while the page is visible. If GitHub is unavailable, the rendered values stay in place.
+- Set `demo` in project or lab frontmatter or in a small-project entry to override the repository's GitHub **Website** URL. The project list links to the demo and the detail page embeds it alongside a direct link for hosts that block embedding.
 - `content:validate` fails if a featured project has no logo or the file is missing.
 
 ## Profile
