@@ -1,5 +1,27 @@
 import { expect, test } from "@playwright/test";
 
+test("detail header gives the logo room without overflowing on phones", async ({ page }) => {
+  await page.setViewportSize({ width: 1440, height: 900 });
+  await page.goto("/projects/markdown-explorer/");
+  await page.evaluate(() => document.fonts.ready);
+
+  const logo = page.locator(".case-study-logo");
+  const title = page.getByRole("heading", { level: 1, name: "Markdown Explorer" });
+  expect((await logo.boundingBox())?.width).toBeGreaterThanOrEqual(96);
+  expect(
+    await title.evaluate((node) => parseFloat(getComputedStyle(node).fontSize)),
+  ).toBeLessThanOrEqual(72);
+
+  await page.setViewportSize({ width: 320, height: 812 });
+  await expect(title).toBeVisible();
+  expect((await logo.boundingBox())?.width).toBeGreaterThanOrEqual(56);
+  expect(
+    await page
+      .locator(".case-study-title-row")
+      .evaluate((row) => row.scrollWidth - row.clientWidth),
+  ).toBeLessThanOrEqual(1);
+});
+
 for (const path of ["/", "/projects/", "/lab/"]) {
   test(`project cards are spaced apart on phones: ${path}`, async ({ page }) => {
     await page.setViewportSize({ width: 375, height: 812 });
