@@ -125,7 +125,7 @@
     "slug": "opendrive",
     "name": "opendrive",
     "url": "https://github.com/the-long-ride/opendrive",
-    "stars": 2,
+    "stars": 3,
     "primaryLanguage": "Rust",
     "latestRelease": {
       "tag": "v0.4.0",
@@ -133,9 +133,9 @@
       "publishedAt": "2026-12-01T04:29:47Z"
     },
     "hasRelease": true,
-    "totalDownloads": 53,
+    "totalDownloads": 55,
     "logoUrl": "/projects/opendrive/logo.svg",
-    "updatedAt": "2026-12-01T18:40:15Z",
+    "updatedAt": "2026-12-06T10:32:10Z",
     "pushedAt": "2026-12-01T18:38:13Z",
     "homepage": ""
   },
@@ -143,7 +143,7 @@
     "slug": "quotashift",
     "name": "QuotaShift",
     "url": "https://github.com/the-long-ride/QuotaShift",
-    "stars": 4,
+    "stars": 5,
     "primaryLanguage": "TypeScript",
     "latestRelease": {
       "tag": "v1.3.6",
@@ -151,9 +151,9 @@
       "publishedAt": "2026-12-04T04:49:45Z"
     },
     "hasRelease": true,
-    "totalDownloads": 291,
+    "totalDownloads": 337,
     "logoUrl": "https://raw.githubusercontent.com/the-long-ride/QuotaShift/main/assets/icons/quota-shift-logo.png",
-    "updatedAt": "2026-12-01T09:49:17Z",
+    "updatedAt": "2026-12-06T05:09:27Z",
     "pushedAt": "2026-12-04T04:03:07Z",
     "homepage": "https://the-long-ride.github.io/QuotaShift/"
   },
