@@ -92,22 +92,22 @@
     "stars": 17,
     "primaryLanguage": "TypeScript",
     "latestRelease": {
-      "tag": "v1.7.2",
-      "url": "https://github.com/the-long-ride/markdown-explorer/releases/tag/v1.7.2",
-      "publishedAt": "2026-11-22T05:50:28Z"
+      "tag": "v1.7.3",
+      "url": "https://github.com/the-long-ride/markdown-explorer/releases/tag/v1.7.3",
+      "publishedAt": "2026-12-08T04:58:26Z"
     },
     "hasRelease": true,
-    "totalDownloads": 1138,
+    "totalDownloads": 1160,
     "logoUrl": "https://raw.githubusercontent.com/the-long-ride/markdown-explorer/main/ui/assets/logos/logo.png",
     "updatedAt": "2026-12-04T02:31:27Z",
-    "pushedAt": "2026-12-07T11:07:15Z",
+    "pushedAt": "2026-12-08T04:44:57Z",
     "homepage": "https://the-long-ride.github.io/markdown-explorer/"
   },
   "markdown-them": {
     "slug": "markdown-them",
     "name": "markdown-them",
     "url": "https://github.com/the-long-ride/markdown-them",
-    "stars": 5,
+    "stars": 6,
     "primaryLanguage": "TypeScript",
     "latestRelease": {
       "tag": "v1.4.2",
@@ -115,9 +115,9 @@
       "publishedAt": "2026-11-23T17:11:53Z"
     },
     "hasRelease": true,
-    "totalDownloads": 129,
+    "totalDownloads": 130,
     "logoUrl": "https://raw.githubusercontent.com/the-long-ride/markdown-them/main/assets/markdown-them-logo.png",
-    "updatedAt": "2026-11-27T07:40:18Z",
+    "updatedAt": "2026-12-08T11:08:37Z",
     "pushedAt": "2026-12-02T00:00:24Z",
     "homepage": "https://the-long-ride.github.io/markdown-them/"
   },
@@ -133,7 +133,7 @@
       "publishedAt": "2026-12-01T04:29:47Z"
     },
     "hasRelease": true,
-    "totalDownloads": 55,
+    "totalDownloads": 57,
     "logoUrl": "/projects/opendrive/logo.svg",
     "updatedAt": "2026-12-06T10:32:10Z",
     "pushedAt": "2026-12-07T05:48:41Z",
@@ -154,7 +154,7 @@
     "totalDownloads": 339,
     "logoUrl": "https://raw.githubusercontent.com/the-long-ride/QuotaShift/main/assets/icons/quota-shift-logo.png",
     "updatedAt": "2026-12-06T05:09:27Z",
-    "pushedAt": "2026-12-04T04:03:07Z",
+    "pushedAt": "2026-12-08T15:11:09Z",
     "homepage": "https://the-long-ride.github.io/QuotaShift/"
   },
   "voxveil": {
