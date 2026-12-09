@@ -14,7 +14,7 @@
     "totalDownloads": 60,
     "logoUrl": "https://raw.githubusercontent.com/the-long-ride/aevra/main/assets/aevra-logo.png",
     "updatedAt": "2026-11-01T13:08:17Z",
-    "pushedAt": "2026-11-29T12:00:59Z",
+    "pushedAt": "2026-12-09T08:39:52Z",
     "homepage": "https://www.npmjs.com/package/@the-long-ride/aevra"
   },
   "aevra-browser-use": {
@@ -32,7 +32,7 @@
     "totalDownloads": 6,
     "logoUrl": "https://raw.githubusercontent.com/the-long-ride/aevra-browser-use/main/shared/aevra/apps/extension/icons/icon-128.png",
     "updatedAt": "2026-11-06T06:03:42Z",
-    "pushedAt": "2026-11-29T12:01:52Z",
+    "pushedAt": "2026-12-09T08:40:27Z",
     "homepage": ""
   },
   "aevra-desktop-use": {
@@ -50,7 +50,7 @@
     "totalDownloads": 40,
     "logoUrl": "https://raw.githubusercontent.com/the-long-ride/aevra-desktop-use/main/packaging/icons/aevra-logo.png",
     "updatedAt": "2026-11-04T03:50:23Z",
-    "pushedAt": "2026-11-29T12:02:49Z",
+    "pushedAt": "2026-12-09T08:40:41Z",
     "homepage": ""
   },
   "engram": {
@@ -82,7 +82,7 @@
     "totalDownloads": 0,
     "logoUrl": null,
     "updatedAt": "2026-09-13T12:03:29Z",
-    "pushedAt": "2026-09-13T12:03:25Z",
+    "pushedAt": "2026-12-09T07:21:37Z",
     "homepage": null
   },
   "markdown-explorer": {
@@ -97,7 +97,7 @@
       "publishedAt": "2026-12-08T04:58:26Z"
     },
     "hasRelease": true,
-    "totalDownloads": 1160,
+    "totalDownloads": 1162,
     "logoUrl": "https://raw.githubusercontent.com/the-long-ride/markdown-explorer/main/ui/assets/logos/logo.png",
     "updatedAt": "2026-12-04T02:31:27Z",
     "pushedAt": "2026-12-08T04:44:57Z",
@@ -146,15 +146,15 @@
     "stars": 5,
     "primaryLanguage": "TypeScript",
     "latestRelease": {
-      "tag": "v1.3.6",
-      "url": "https://github.com/the-long-ride/QuotaShift/releases/tag/v1.3.6",
-      "publishedAt": "2026-12-04T04:49:45Z"
+      "tag": "v1.3.8",
+      "url": "https://github.com/the-long-ride/QuotaShift/releases/tag/v1.3.8",
+      "publishedAt": "2026-12-09T11:51:34Z"
     },
     "hasRelease": true,
-    "totalDownloads": 339,
+    "totalDownloads": 351,
     "logoUrl": "https://raw.githubusercontent.com/the-long-ride/QuotaShift/main/assets/icons/quota-shift-logo.png",
     "updatedAt": "2026-12-06T05:09:27Z",
-    "pushedAt": "2026-12-08T15:11:09Z",
+    "pushedAt": "2026-12-09T12:39:45Z",
     "homepage": "https://the-long-ride.github.io/QuotaShift/"
   },
   "voxveil": {
