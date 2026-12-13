@@ -146,15 +146,15 @@
     "stars": 5,
     "primaryLanguage": "TypeScript",
     "latestRelease": {
-      "tag": "v1.3.8",
-      "url": "https://github.com/the-long-ride/QuotaShift/releases/tag/v1.3.8",
-      "publishedAt": "2026-12-09T11:51:34Z"
+      "tag": "v1.3.10",
+      "url": "https://github.com/the-long-ride/QuotaShift/releases/tag/v1.3.10",
+      "publishedAt": "2026-12-13T16:25:41Z"
     },
     "hasRelease": true,
-    "totalDownloads": 352,
+    "totalDownloads": 367,
     "logoUrl": "https://raw.githubusercontent.com/the-long-ride/QuotaShift/main/assets/icons/quota-shift-logo.png",
     "updatedAt": "2026-12-06T05:09:27Z",
-    "pushedAt": "2026-12-12T19:37:00Z",
+    "pushedAt": "2026-12-13T16:10:07Z",
     "homepage": "https://the-long-ride.github.io/QuotaShift/"
   },
   "voxveil": {
