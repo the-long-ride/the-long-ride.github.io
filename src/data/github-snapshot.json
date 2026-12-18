@@ -42,12 +42,12 @@
     "stars": 0,
     "primaryLanguage": "Rust",
     "latestRelease": {
-      "tag": "v1.1.0",
-      "url": "https://github.com/the-long-ride/aevra-desktop-use/releases/tag/v1.1.0",
-      "publishedAt": "2026-11-29T12:43:24Z"
+      "tag": "v1.2.0",
+      "url": "https://github.com/the-long-ride/aevra-desktop-use/releases/tag/v1.2.0",
+      "publishedAt": "2026-12-17T11:37:23Z"
     },
     "hasRelease": true,
-    "totalDownloads": 40,
+    "totalDownloads": 64,
     "logoUrl": "https://raw.githubusercontent.com/the-long-ride/aevra-desktop-use/main/packaging/icons/aevra-logo.png",
     "updatedAt": "2026-11-04T03:50:23Z",
     "pushedAt": "2026-12-17T10:53:04Z",
@@ -97,7 +97,7 @@
       "publishedAt": "2026-12-08T04:58:26Z"
     },
     "hasRelease": true,
-    "totalDownloads": 1185,
+    "totalDownloads": 1198,
     "logoUrl": "https://raw.githubusercontent.com/the-long-ride/markdown-explorer/main/ui/assets/logos/logo.png",
     "updatedAt": "2026-12-04T02:31:27Z",
     "pushedAt": "2026-12-08T04:44:57Z",
@@ -128,15 +128,15 @@
     "stars": 3,
     "primaryLanguage": "Rust",
     "latestRelease": {
-      "tag": "v0.4.0",
-      "url": "https://github.com/the-long-ride/opendrive/releases/tag/v0.4.0",
-      "publishedAt": "2026-12-01T04:29:47Z"
+      "tag": "v0.4.1",
+      "url": "https://github.com/the-long-ride/opendrive/releases/tag/v0.4.1",
+      "publishedAt": "2026-12-18T08:31:02Z"
     },
     "hasRelease": true,
-    "totalDownloads": 67,
+    "totalDownloads": 77,
     "logoUrl": "/projects/opendrive/logo.svg",
     "updatedAt": "2026-12-06T10:32:10Z",
-    "pushedAt": "2026-12-17T08:31:23Z",
+    "pushedAt": "2026-12-18T08:57:50Z",
     "homepage": ""
   },
   "quotashift": {
