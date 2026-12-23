@@ -97,10 +97,10 @@
       "publishedAt": "2026-12-08T04:58:26Z"
     },
     "hasRelease": true,
-    "totalDownloads": 1207,
+    "totalDownloads": 1211,
     "logoUrl": "https://raw.githubusercontent.com/the-long-ride/markdown-explorer/main/ui/assets/logos/logo.png",
     "updatedAt": "2026-12-04T02:31:27Z",
-    "pushedAt": "2026-12-21T19:29:33Z",
+    "pushedAt": "2026-12-23T02:06:50Z",
     "homepage": "https://the-long-ride.github.io/markdown-explorer/"
   },
   "markdown-them": {
@@ -133,7 +133,7 @@
       "publishedAt": "2026-12-18T08:31:02Z"
     },
     "hasRelease": true,
-    "totalDownloads": 83,
+    "totalDownloads": 96,
     "logoUrl": "/projects/opendrive/logo.svg",
     "updatedAt": "2026-12-06T10:32:10Z",
     "pushedAt": "2026-12-18T08:57:50Z",
@@ -154,7 +154,7 @@
     "totalDownloads": 378,
     "logoUrl": "https://raw.githubusercontent.com/the-long-ride/QuotaShift/main/assets/icons/quota-shift-logo.png",
     "updatedAt": "2026-12-06T05:09:27Z",
-    "pushedAt": "2026-12-16T07:48:03Z",
+    "pushedAt": "2026-12-22T19:05:35Z",
     "homepage": "https://the-long-ride.github.io/QuotaShift/"
   },
   "voxveil": {
