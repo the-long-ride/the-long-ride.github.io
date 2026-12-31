@@ -32,7 +32,7 @@
     "totalDownloads": 17,
     "logoUrl": "https://raw.githubusercontent.com/the-long-ride/aevra-browser-use/main/shared/aevra/apps/extension/icons/icon-128.png",
     "updatedAt": "2026-11-06T06:03:42Z",
-    "pushedAt": "2026-12-17T09:03:26Z",
+    "pushedAt": "2026-12-30T21:12:51Z",
     "homepage": ""
   },
   "aevra-desktop-use": {
@@ -97,7 +97,7 @@
       "publishedAt": "2026-12-08T04:58:26Z"
     },
     "hasRelease": true,
-    "totalDownloads": 1244,
+    "totalDownloads": 1267,
     "logoUrl": "https://raw.githubusercontent.com/the-long-ride/markdown-explorer/main/ui/assets/logos/logo.png",
     "updatedAt": "2026-12-04T02:31:27Z",
     "pushedAt": "2026-12-23T02:06:50Z",
@@ -115,10 +115,10 @@
       "publishedAt": "2026-12-16T12:49:12Z"
     },
     "hasRelease": true,
-    "totalDownloads": 181,
+    "totalDownloads": 182,
     "logoUrl": "https://raw.githubusercontent.com/the-long-ride/markdown-them/main/assets/markdown-them-logo.png",
     "updatedAt": "2026-12-14T17:38:40Z",
-    "pushedAt": "2026-12-16T12:43:39Z",
+    "pushedAt": "2026-12-30T20:15:26Z",
     "homepage": "https://the-long-ride.github.io/markdown-them/"
   },
   "opendrive": {
@@ -136,7 +136,7 @@
     "totalDownloads": 111,
     "logoUrl": "/projects/opendrive/logo.svg",
     "updatedAt": "2026-12-06T10:32:10Z",
-    "pushedAt": "2026-12-18T08:57:50Z",
+    "pushedAt": "2026-12-30T22:12:57Z",
     "homepage": ""
   },
   "quotashift": {
