@@ -97,10 +97,10 @@
       "publishedAt": "2026-12-08T04:58:26Z"
     },
     "hasRelease": true,
-    "totalDownloads": 1267,
+    "totalDownloads": 1282,
     "logoUrl": "https://raw.githubusercontent.com/the-long-ride/markdown-explorer/main/ui/assets/logos/logo.png",
     "updatedAt": "2026-12-04T02:31:27Z",
-    "pushedAt": "2026-12-23T02:06:50Z",
+    "pushedAt": "2026-12-31T20:06:19Z",
     "homepage": "https://the-long-ride.github.io/markdown-explorer/"
   },
   "markdown-them": {
@@ -115,7 +115,7 @@
       "publishedAt": "2026-12-16T12:49:12Z"
     },
     "hasRelease": true,
-    "totalDownloads": 182,
+    "totalDownloads": 183,
     "logoUrl": "https://raw.githubusercontent.com/the-long-ride/markdown-them/main/assets/markdown-them-logo.png",
     "updatedAt": "2026-12-14T17:38:40Z",
     "pushedAt": "2026-12-30T20:15:26Z",
